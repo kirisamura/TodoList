@@ -1,0 +1,29 @@
+[
+  {
+    "resource": "game_hollow_knight.jpg",
+    "dimensions": [
+      460,
+      215
+    ],
+    "sha256": "8886d642286de5411b216173b078d9d95f97cb5343e8d8042970ca4ba40d5d7d",
+    "packaged_unchanged": true
+  },
+  {
+    "resource": "game_minecraft.jpg",
+    "dimensions": [
+      1170,
+      500
+    ],
+    "sha256": "7776630d5e442dfa857adcc30f62b74c3237b5a2ce89ab9eecafa38138f0ba55",
+    "packaged_unchanged": true
+  },
+  {
+    "resource": "game_slay_the_spire.jpg",
+    "dimensions": [
+      460,
+      215
+    ],
+    "sha256": "80257d5e69941643400646506e49eb555d8de28ec6f2c87e9774776c90d4e85a",
+    "packaged_unchanged": true
+  }
+]

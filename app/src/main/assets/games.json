@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Minecraft",
+    "description": "Исследовать мир, построить базу и победить дракона Края. Личную цель прохождения можно выбрать самостоятельно.",
+    "genre": "Песочница",
+    "imageKey": "minecraft",
+    "isCompleted": false
+  },
+  {
+    "id": 2,
+    "title": "Hollow Knight",
+    "description": "Исследовать Халлоунест, освоить способности рыцаря и добраться до финала истории.",
+    "genre": "Метроидвания",
+    "imageKey": "hollow_knight",
+    "isCompleted": false
+  },
+  {
+    "id": 3,
+    "title": "Slay the Spire",
+    "description": "Собрать колоду, пройти три акта и победить финального босса забега. После победы можно повышать сложность.",
+    "genre": "Карточный roguelike",
+    "imageKey": "slay_the_spire",
+    "isCompleted": true
+  }
+]

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuite name="com.example.gamebacklog.GameUseCasesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-12T05:29:20" time="0.158">
+  <properties/>
+  <testcase name="getGamesUseCase_returnsThreeGamesFromJson" classname="com.example.gamebacklog.GameUseCasesTest" time="0.146"/>
+  <testcase name="toggleTwice_restoresInitialState" classname="com.example.gamebacklog.GameUseCasesTest" time="0.004"/>
+  <testcase name="newRepository_startsWithOriginalJson" classname="com.example.gamebacklog.GameUseCasesTest" time="0.003"/>
+  <testcase name="toggleGame_changesOnlySelectedStatus" classname="com.example.gamebacklog.GameUseCasesTest" time="0.003"/>
+  <system-out></system-out>
+  <system-err></system-err>
+</testsuite>

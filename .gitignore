@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+.kotlin/
+__pycache__/
+/ui-test-results.txt
+evidence/capture-error.txt
+evidence/latest-ui.xml
+evidence/screencap-response.bin
+evidence/screencap-notices.txt
+evidence/emulator-settings-before.json
+local.properties
+**/build/
+*.iml
+captures/
+.DS_Store

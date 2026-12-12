@@ -1,0 +1,15 @@
+{
+  "name": "com.example.gamebacklog.GameUseCasesTest",
+  "tests": "4",
+  "failures": "0",
+  "errors": "0",
+  "skipped": "0",
+  "timestamp": "2026-12-12T05:29:20",
+  "time": "0.158",
+  "testcases": [
+    "getGamesUseCase_returnsThreeGamesFromJson",
+    "toggleTwice_restoresInitialState",
+    "newRepository_startsWithOriginalJson",
+    "toggleGame_changesOnlySelectedStatus"
+  ]
+}

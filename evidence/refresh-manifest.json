@@ -1,0 +1,23 @@
+{
+  "completed_at_utc": "2026-12-12T05:32:02.369879+00:00",
+  "device": "emulator-5554",
+  "instrumentation_passed": true,
+  "files": {
+    "app/build/outputs/apk/debug/app-debug.apk": "3b825a87276a544252c52c128c8de3a49a854e774398b76d3181f68104e6f192",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "2c1f9b1f8e4c10d949805f2a20349fa2177e03e56b67bf55caf521cd7bd93050",
+    "app/src/main/res/drawable-nodpi/game_hollow_knight.jpg": "8886d642286de5411b216173b078d9d95f97cb5343e8d8042970ca4ba40d5d7d",
+    "app/src/main/res/drawable-nodpi/game_minecraft.jpg": "7776630d5e442dfa857adcc30f62b74c3237b5a2ce89ab9eecafa38138f0ba55",
+    "app/src/main/res/drawable-nodpi/game_slay_the_spire.jpg": "80257d5e69941643400646506e49eb555d8de28ec6f2c87e9774776c90d4e85a",
+    "evidence/screenshots/01_game_list.png": "a8fb5fc5275d5ae99de47451b3c6677cb5ddca24e15061f6b77b84063090e71f",
+    "evidence/screenshots/02_list_scrolled.png": "2a347a6c88a19f0a4701fabf913eef25b33f20c285577c069a4544690debfacc",
+    "evidence/screenshots/05_light_theme.png": "c16625b8b0679d4c58c615088de42263732f3a0c4c3e821b0a347f3c7785d565",
+    "evidence/screenshots/06_dark_theme.png": "8605a354ef90a2948a669fc9b2871b931f0aa9b3cd069536a0b31f328f256612",
+    "evidence/screenshots/09_counter_before.png": "c349a1e0dca8911c45f7166b0abe359deed587a175a691152146f4bd355d3471",
+    "evidence/screenshots/10_counter_after.png": "b74e5f84986a8965d23c56e0e498fd7a714825cf984ea01b8a51972bdc25085e",
+    "evidence/screenshots/11_home.png": "68c215b9cf835ed17fd192f05c89c221673b2bffda704044e6d8ac063f36220e",
+    "evidence/screenshots/12_game_details.png": "de7c1f92bcd383bad920bbcb1252fd21e7bceabe43d7cb0f28f5f48bde2de678",
+    "evidence/screenshots/13_compact.png": "58e553721c6d3e623fceb2cfa5281e31a847e8a0c95fce20eb720647400f92a3",
+    "evidence/screenshots/14_expanded.png": "f5ac1bef6356a037a1af1cae797588a07ec002ea82a93ba0a510c59f48483970",
+    "evidence/screenshots/17_completed.png": "2470f81062c4286b97753449bd5c674254a56765af5d481e655ab6c16ab41f4f"
+  }
+}
