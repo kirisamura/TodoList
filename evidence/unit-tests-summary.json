@@ -4,8 +4,8 @@
   "failures": "0",
   "errors": "0",
   "skipped": "0",
-  "timestamp": "2026-12-12T05:29:20",
-  "time": "0.158",
+  "timestamp": "2026-12-12T06:06:40",
+  "time": "0.12",
   "testcases": [
     "getGamesUseCase_returnsThreeGamesFromJson",
     "toggleTwice_restoresInitialState",

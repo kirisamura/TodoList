@@ -6,13 +6,18 @@ import json
 import os
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
+from write_validation import write_validation
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'evidence'
 ADB = Path(os.environ['LOCALAPPDATA']) / 'Android/Sdk/platform-tools/adb.exe'
 
 
-def run(args, timeout=180):
+def run(args, timeout=180, stream=False):
+    if stream:
+        subprocess.run([str(x) for x in args], cwd=ROOT, timeout=timeout, check=True)
+        return ''
     p = subprocess.run([str(x) for x in args], cwd=ROOT, stdout=subprocess.PIPE,
                        stderr=subprocess.STDOUT, timeout=timeout)
     text = p.stdout.decode('utf-8', 'replace')
@@ -44,8 +49,21 @@ def main():
     (ROOT / 'ui-test-results.txt').write_text(tests, encoding='utf-8')
     if 'OK (4 tests)' not in tests:
         raise RuntimeError('Instrumented tests did not pass; see ui-test-results.txt.')
-    run([sys.executable, ROOT / 'scripts/capture_evidence.py'], timeout=600)
+    (OUT / 'ui-test-results.txt').write_text(tests, encoding='utf-8')
+    unit_path = ROOT / 'app/build/test-results/testDebugUnitTest/TEST-com.example.gamebacklog.GameUseCasesTest.xml'
+    unit_tree = ET.parse(unit_path)
+    unit = unit_tree.getroot()
+    if (unit.get('tests'), unit.get('failures'), unit.get('errors')) != ('4', '0', '0'):
+        raise RuntimeError('Unit tests did not pass.')
+    unit.attrib.pop('hostname', None)
+    unit_tree.write(OUT / 'unit-tests.xml', encoding='utf-8', xml_declaration=True)
+    summary = {k: unit.get(k) for k in ['name', 'tests', 'failures', 'errors', 'skipped', 'timestamp', 'time']}
+    summary['testcases'] = [n.get('name') for n in unit.findall('testcase')]
+    (OUT / 'unit-tests-summary.json').write_text(json.dumps(summary, indent=2), encoding='utf-8')
+    run([sys.executable, ROOT / 'scripts/capture_evidence.py'], timeout=600, stream=True)
     tracked = apks + sorted((ROOT / 'app/src/main/res/drawable-nodpi').glob('game_*.jpg'))
+    tracked += sorted((ROOT / 'app/src/main/java/com/example/gamebacklog/presentation/ui/theme').glob('*.kt'))
+    tracked += [OUT / 'theme-import.json', OUT / 'unit-tests.xml', OUT / 'ui-test-results.txt']
     tracked += sorted((OUT / 'screenshots').glob('*.png'))
     manifest = {
         'completed_at_utc': datetime.now(timezone.utc).isoformat(),
@@ -55,6 +73,7 @@ def main():
                   for p in tracked},
     }
     (OUT / 'refresh-manifest.json').write_text(json.dumps(manifest, indent=2), encoding='utf-8')
+    write_validation(ROOT)
     print('REFRESH SUCCESS: 4 UI tests and 11 real screenshots', flush=True)
 
 
